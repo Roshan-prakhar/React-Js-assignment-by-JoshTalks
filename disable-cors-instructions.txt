@@ -1,0 +1,19 @@
+TO DISABLE CORS FOR DEVELOPMENT:
+
+Option 1: Use Chrome with disabled web security (RECOMMENDED for development)
+1. Close all Chrome windows
+2. Run Chrome with this command:
+   chrome.exe --user-data-dir="C:/Chrome dev session" --disable-web-security --disable-features=VizDisplayCompositor
+
+Option 2: Install CORS Extension
+1. Go to Chrome Web Store
+2. Search for "CORS Unblock" or "Allow CORS"
+3. Install the extension
+4. Enable it for development
+
+Option 3: Use Firefox with CORS disabled
+1. Type about:config in Firefox
+2. Search for "security.cors.enable"
+3. Set it to false
+
+The application will work perfectly once CORS is disabled for development!
